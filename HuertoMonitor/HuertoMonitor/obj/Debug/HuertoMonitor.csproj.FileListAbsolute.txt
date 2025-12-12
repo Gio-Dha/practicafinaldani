@@ -1,0 +1,12 @@
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\bin\Debug\HuertoMonitor.exe.config
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\bin\Debug\HuertoMonitor.exe
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\bin\Debug\HuertoMonitor.pdb
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\bin\Debug\System.IO.Ports.dll
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\bin\Debug\System.IO.Ports.xml
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.csproj.AssemblyReference.cache
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.Properties.Resources.resources
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.csproj.GenerateResource.cache
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.csproj.CoreCompileInputs.cache
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMo.34B90D0D.Up2Date
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.exe
+C:\Users\MANUEL\source\repos\HuertoMonitor\HuertoMonitor\obj\Debug\HuertoMonitor.pdb
